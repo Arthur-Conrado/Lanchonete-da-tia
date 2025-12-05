@@ -1,0 +1,205 @@
+{
+  "info": {
+    "name": "Lanchonete da Tia Marlene API",
+    "description": "API REST para gerenciamento da Lanchonete da Tia Marlene",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Clientes",
+      "item": [
+        {
+          "name": "Criar Cliente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\\n  \\\"nome\\\": \\\"João Silva\\\",\\n  \\\"telefone\\\": \\\"(11) 98765-4321\\\",\\n  \\\"endereco\\\": {\\n    \\\"rua\\\": \\\"Rua das Flores\\\",\\n    \\\"numero\\\": \\\"123\\\",\\n    \\\"complemento\\\": \\\"Apto 45\\\",\\n    \\\"bairro\\\": \\\"Centro\\\",\\n    \\\"cidade\\\": \\\"São Paulo\\\",\\n    \\\"estado\\\": \\\"SP\\\",\\n    \\\"cep\\\": \\\"01310-100\\\"\\n  }\\n}\""
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/clientes",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "clientes"]
+            }
+          }
+        },
+        {
+          "name": "Listar Clientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/clientes",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "clientes"]
+            }
+          }
+        },
+        {
+          "name": "Obter Cliente por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/clientes/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "clientes", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Produtos",
+      "item": [
+        {
+          "name": "Criar Produto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\\n  \\\"nome\\\": \\\"Pastel de Carne\\\",\\n  \\\"preco\\\": 8.50,\\n  \\\"categoria\\\": \\\"SALGADO\\\"\\n}\""
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/produtos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "produtos"]
+            }
+          }
+        },
+        {
+          "name": "Listar Produtos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/produtos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "produtos"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Funcionários",
+      "item": [
+        {
+          "name": "Criar Funcionário",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\\n  \\\"nome\\\": \\\"Marlene\\\",\\n  \\\"cargo\\\": \\\"Proprietária\\\",\\n  \\\"salario\\\": 3000.00\\n}\""
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/funcionarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "funcionarios"]
+            }
+          }
+        },
+        {
+          "name": "Listar Funcionários",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/funcionarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "funcionarios"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pedidos",
+      "item": [
+        {
+          "name": "Criar Pedido",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\\n  \\\"clienteId\\\": 1,\\n  \\\"funcionarioId\\\": 1,\\n  \\\"itens\\\": [\\n    {\\n      \\\"produtoId\\\": 1,\\n      \\\"quantidade\\\": 2\\n    }\\n  ]\\n}\""
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/pedidos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "pedidos"]
+            }
+          }
+        },
+        {
+          "name": "Listar Pedidos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/pedidos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "pedidos"]
+            }
+          }
+        },
+        {
+          "name": "Obter Pedido por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/pedidos/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "pedidos", "1"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
